@@ -6,7 +6,8 @@
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(gh repo create:*)",
-      "Bash(where:*)"
+      "Bash(where:*)",
+      "Bash(git mv:*)"
     ]
   }
 }
