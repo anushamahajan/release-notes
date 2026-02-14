@@ -7,7 +7,10 @@
       "Bash(git commit:*)",
       "Bash(gh repo create:*)",
       "Bash(where:*)",
-      "Bash(git mv:*)"
+      "Bash(git mv:*)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" --version)",
+      "Bash(\"/c/Users/anush/AppData/Local/Programs/GitHub CLI/gh.exe\" --version)",
+      "Bash(cmd.exe //c \"gh --version\")"
     ]
   }
 }
